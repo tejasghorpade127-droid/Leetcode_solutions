@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 ## Hash Table
 |  |
 | ------- |
@@ -18,9 +19,14 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 | [0409-longest-palindrome](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0409-longest-palindrome) |
 ## Greedy
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0409-longest-palindrome) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
