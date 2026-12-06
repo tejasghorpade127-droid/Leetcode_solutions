@@ -6,12 +6,14 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0009-palindrome-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 | [0485-max-consecutive-ones](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
 |  |
 | ------- |
