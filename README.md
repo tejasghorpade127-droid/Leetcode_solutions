@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
+| [0485-max-consecutive-ones](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
