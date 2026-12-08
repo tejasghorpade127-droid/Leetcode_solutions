@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
+| [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
 | [0485-max-consecutive-ones](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1089-duplicate-zeros) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
 | [0977-squares-of-a-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1089-duplicate-zeros) |
 ## Sorting
