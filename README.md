@@ -18,11 +18,13 @@ A collection of LeetCode questions to ace the coding interview!
 | [0977-squares-of-a-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1089-duplicate-zeros) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0001-two-sum) |
 | [0409-longest-palindrome](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0409-longest-palindrome) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## String
 |  |
 | ------- |
@@ -43,8 +45,14 @@ A collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
 | [0977-squares-of-a-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1089-duplicate-zeros) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Sorting
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1346-check-if-n-and-its-double-exist) |
+## Binary Search
+|  |
+| ------- |
+| [1346-check-if-n-and-its-double-exist](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 <!---LeetCode Topics End-->
