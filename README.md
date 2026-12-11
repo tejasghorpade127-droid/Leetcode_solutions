@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
+| [0905-sort-array-by-parity](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 | [0941-valid-mountain-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1089-duplicate-zeros) |
@@ -47,12 +48,14 @@ A collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0283-move-zeroes) |
+| [0905-sort-array-by-parity](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1089-duplicate-zeros) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Sorting
 |  |
 | ------- |
+| [0905-sort-array-by-parity](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Binary Search
