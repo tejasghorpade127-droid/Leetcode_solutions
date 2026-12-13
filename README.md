@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0414-third-maximum-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0905-sort-array-by-parity](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 | [0941-valid-mountain-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0941-valid-mountain-array) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0001-two-sum) |
 | [0409-longest-palindrome](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0409-longest-palindrome) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## String
 |  |
