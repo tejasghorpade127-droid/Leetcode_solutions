@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
+| [0151-reverse-words-in-a-string](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0344-reverse-string) |
 | [0409-longest-palindrome](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0409-longest-palindrome) |
 ## Greedy
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
+| [0151-reverse-words-in-a-string](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0344-reverse-string) |
