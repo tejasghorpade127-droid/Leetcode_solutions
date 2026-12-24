@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0014-longest-common-prefix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
+| [0054-spiral-matrix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -99,4 +100,12 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0118-pascals-triangle](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
