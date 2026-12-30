@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0118-pascals-triangle](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0409-longest-palindrome](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0705-design-hashset](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0705-design-hashset) |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0414-third-maximum-number) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0905-sort-array-by-parity) |
