@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0054-spiral-matrix](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
+| [0136-single-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0283-move-zeroes) |
@@ -125,4 +126,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0705-design-hashset) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
