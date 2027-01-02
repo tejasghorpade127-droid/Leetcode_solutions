@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0009-palindrome-number) |
+| [0202-happy-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0202-happy-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Array
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0409-longest-palindrome) |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0027-remove-element) |
 | [0151-reverse-words-in-a-string](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -135,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0136-single-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0136-single-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/tejasghorpade127-droid/Leetcode_solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
